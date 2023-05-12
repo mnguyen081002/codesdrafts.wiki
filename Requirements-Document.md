@@ -51,9 +51,9 @@ Hệ thống cần tương thích với các trình duyệt phổ biến như Ch
 ## Yêu cầu về kiểm thử:
 Dự án cần có quy trình kiểm thử chi tiết và kỹ lưỡng để đảm bảo tính ổn định và chất lượng của hệ thống.
 Cần thực hiện kiểm thử đơn vị, kiểm thử tích hợp và kiểm thử chức năng để xác minh rằng hệ thống hoạt động đúng theo yêu cầu.
-Yêu cầu về tài liệu và hỗ trợ:
+## Yêu cầu về tài liệu và hỗ trợ:
 Dự án cần cung cấp tài liệu hướng dẫn chi tiết cho người dùng về cách sử dụng website và các tính năng.
 Cần có một hệ thống hỗ trợ hoặc trung tâm trợ giúp để người dùng có thể gửi yêu cầu hỗ trợ và nhận được hỗ trợ từ đội ngũ hỗ trợ.
-Yêu cầu về triển khai và quản lý:
+## Yêu cầu về triển khai và quản lý:
 Dự án cần có quy trình triển khai rõ ràng và đáng tin cậy để đưa hệ thống vào hoạt động.
 Cần cung cấp các công cụ quản lý hệ thống để giám sát, ghi nhật ký và quản lý lỗi.
